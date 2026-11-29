@@ -27,7 +27,7 @@ Highlight: "Order placement is one transaction with an atomic stock update, so s
 Screen: `SecurityConfig.java`, `application.properties` (secret comes from environment), `.env.example`.
 
 ## 1:25-1:40 Step 4: Tests
-"Bob wrote integration tests for auth, admin-only access, overselling and rollback. I ran `mvn test` and all 6 pass. <Describe one thing you fixed or changed with Bob.>"
+"Bob wrote integration tests for auth, admin-only access, overselling and rollback. I ran `mvn test` and all 6 pass. One important change I made with IBM Bob was implementing JWT-based authentication and role-based access control. This ensures that only authorized users can access protected APIs, and only administrators can add or manage books. I also verified the functionality through API testing."
 Screen: window 1 -> `mvn test` -> "Tests run: 6, Failures: 0".
 
 ## 1:40-2:50 Step 5: Live demo (window 2)
