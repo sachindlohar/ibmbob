@@ -10,7 +10,7 @@ Say what really happened in YOUR Bob session. Edit the lines marked <...> to mat
 - In window 1 set: `$env:JWT_SECRET` (32+ chars) and `$env:ADMIN_EMAIL = "admin@example.com"`, then `mvn spring-boot:run`.
 
 ## 0:00-0:15 Intro
-"Hi, I'm <name>. For my Applied AI Specialist capstone I built the backend for an eCommerce bookstore in Java and Spring Boot, using IBM Bob as my agentic IDE. I'll show how I went from a prompt to a tested, running API."
+"Hi, I'm Sachin Lohar. For my Applied AI Specialist capstone I built the backend for an eCommerce bookstore in Java and Spring Boot, using IBM Bob as my agentic IDE. I'll show how I went from a prompt to a tested, running API."
 Screen: Bob open on the project.
 
 ## 0:15-0:40 Step 1: Plan
